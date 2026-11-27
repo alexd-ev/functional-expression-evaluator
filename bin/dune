@@ -1,0 +1,4 @@
+(executable
+ (public_name functional-expression-evaluator)
+ (name main)
+ (libraries functional_expression_evaluator))
