@@ -36,6 +36,8 @@ dune test
 functional-expression-evaluator/
 ├── _build/                                     - Generated build directory
 ├── _opam/                                      - Generated local opam switch environment
+├── .vscode/
+│   └── settings.json                           - IDE settings
 ├── bin/
 │   ├── dune                                    - Executable configuration
 │   └── main.ml                                 - Main console entrypoint
