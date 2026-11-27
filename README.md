@@ -48,10 +48,10 @@ functional-expression-evaluator/
 │   └── test_functional_expression_evaluator.ml - Unit tests
 ├── .gitignore                                  - Ignore ocamlbuild and switch files
 ├── .ocamlformat                                - OCaml formatter
-├── dune-project                                - Dune project metadata configuration
-├── functional-expression-evaluator.opam        - Build configuration
 ├── LICENSE                                     - GPL-3.0 licence
-└── README.md                                   - Documentation
+├── README.md                                   - Documentation
+├── dune-project                                - Dune project metadata configuration
+└── functional-expression-evaluator.opam        - Build configuration
 ```
 
 ## Libraries
