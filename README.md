@@ -34,8 +34,8 @@ dune test
 ## Project Structure
 ```
 functional-expression-evaluator/
-├── _build                                      - Generated build directory
-├── _opam                                       - Generated local opam switch environment
+├── _build/                                     - Generated build directory
+├── _opam/                                      - Generated local opam switch environment
 ├── bin/
 │   ├── dune                                    - Executable configuration
 │   └── main.ml                                 - Main console entrypoint
