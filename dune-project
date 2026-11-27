@@ -11,7 +11,7 @@
 
 (maintainers "Alex Davidson <alexdev719@gmail.com>")
 
-(license GPL-3.0)
+(license GPL-3.0-only)
 
 (documentation
  https://github.com/alexd-ev/functional-expression-evaluator/blob/main/README.md)
