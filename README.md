@@ -3,9 +3,32 @@
 My mathematical functional expression evaluator project in OCaml. Utilises the Dune build system and Meta Language Interfaces for the libraries.
 
 ## Technical Specification
-To run the project locally, the [opam](https://opam.ocaml.org/) package manager for OCaml is required. Create a local opam switch, which is similar to a virtual environment with a stable version by running this command in a terminal:
+To run the project locally, the [opam](https://opam.ocaml.org/) package manager for OCaml is required. Create a local opam switch (similar to a virtual environment) with the project and testing dependencies, with a stable version and also generated the executable by running this command in a terminal:
 ```bash
-opam switch create . 5.3.0
+opam switch create . 5.3.0 --with-test -y
+```
+Now activate the opam switch environment:
+#### macOS/Linux
+```bash
+eval $(opam env)
+```
+
+#### Windows
+```bash
+(& opam env) -split '\r?\n' | ForEach-Object { Invoke-Expression $_ }
+```
+
+Then can run the executable directly:
+```bash
+functional-expression-evaluator
+```
+Or can build the project and run the byte-compiled executable:
+```bash
+dune exec bin/main.exe
+```
+Testing suite:
+```bash
+dune test
 ```
 
 ## Project Structure
