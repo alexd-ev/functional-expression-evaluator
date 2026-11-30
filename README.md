@@ -45,6 +45,14 @@ dune test
     * `eval.mli` (Expression evaluation engine)
     * `pipeline.mli` (Expression batch processor)
 
+## Source Files
+```
+main.ml                                         - Main application entrypoint
+ast.ml                                          - Abstract syntax tree type definitions
+eval.ml                                         - Expression evaluation engine implementation
+pipeline.ml                                     - Expression batch processor implementation
+```
+
 ## Project Structure
 ```
 functional-expression-evaluator/
