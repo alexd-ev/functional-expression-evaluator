@@ -1,6 +1,6 @@
 # Functional Expression Evaluator
 ## Overview
-My mathematical functional expression evaluator project in OCaml. Utilises the Dune build system and Meta Language Interfaces for the libraries.
+My mathematical functional expression evaluator project in OCaml. Utilises the Dune build system and Meta Language Interfaces for the libraries. The project showcases functional programming.
 
 ## Technical Specification
 To run the project locally, the [opam](https://opam.ocaml.org/) package manager for OCaml is required. Run this command in a terminal to initialise `opam` and setup a base switch if have not already:
