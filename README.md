@@ -12,7 +12,7 @@ Follow the prompts if any, then create a local opam switch (similar to a virtual
 opam switch create . 5.3.0 --with-test -y
 ```
 Now activate the opam switch environment:
-#### macOS/Linux
+#### macOS/Linux/WSL
 ```bash
 eval $(opam env)
 ```
