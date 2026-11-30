@@ -35,6 +35,16 @@ Testing suite:
 dune test
 ```
 
+## Libraries
+* `dune` (Build system)
+* `ocaml` (Toplevel interpreter)
+* `alcotest` (Testing framework)
+* `odoc` (Build documentation)
+* `functional-expression-evaluator`
+    * `ast.mli` (Abstract syntax tree type definitions)
+    * `eval.mli` (Expression evaluation engine)
+    * `pipeline.mli` (Expression batch processor)
+
 ## Project Structure
 ```
 functional-expression-evaluator/
@@ -59,16 +69,6 @@ functional-expression-evaluator/
 ├── dune-project                                - Dune project metadata configuration
 └── functional-expression-evaluator.opam        - Build configuration
 ```
-
-## Libraries
-* `dune` (Build system)
-* `ocaml` (Toplevel interpreter)
-* `alcotest` (Testing framework)
-* `odoc` (Build documentation)
-* `functional-expression-evaluator`
-    * `ast.mli` (Abstract syntax tree type definitions)
-    * `eval.mli` (Expression evaluation engine)
-    * `pipeline.mli` (Expression batch processor)
 
 # Author
 `alexd-ev` (Alex Davidson)
